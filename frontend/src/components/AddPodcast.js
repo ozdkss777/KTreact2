@@ -16,7 +16,7 @@ export default function AddPodcast() {
     const data = { title, description, cover, audioUrl, duration };
 
     try {
-      const response = await fetch("http://localhost:5000/api/podcast/podcast", {
+      const response = await fetch(`http://localhost:9000/api/podcast/podcast`, {
         method: "POST",
         headers: { 'Content-Type': "application/json" },
         body: JSON.stringify(data)

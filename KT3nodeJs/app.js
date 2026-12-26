@@ -12,7 +12,7 @@ import cors from "cors"
 import path from "path";
 const __fileName = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__fileName)
-const PORT = 5000;
+const PORT = 9000;
 const app = express();
 app.use(cors())
 app.use(express.json())

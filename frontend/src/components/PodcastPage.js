@@ -8,7 +8,7 @@ export default function PodcastPage() {
   const [podcast, setPodcast] = useState(null);
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/podcast/podcast/${id}`)
+    fetch(`http://localhost:9000/api/podcast/podcast/${id}`)
       .then(res => res.json())
       .then(data => setPodcast(data))
       .catch(err => console.error(err));

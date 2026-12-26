@@ -13,7 +13,7 @@ export default function Reg() {
     }
 
     try {
-      const response = await fetch("http://localhost:5000/api/user/registration", {
+      const response = await fetch(`http://localhost:9000/api/user/registration`, {
         method: "POST",
         headers: { 'Content-Type': "application/json" },
         body: JSON.stringify({ firstname, lastname, email, password })

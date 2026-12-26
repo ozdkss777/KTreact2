@@ -7,7 +7,7 @@ export default function PodcastList({addToCart}) {
   console.log(podcast);
   
   useEffect(()=>{
-    fetch(`http://localhost:5000/api/podcast/podcast`).then((res)=>{
+    fetch(`http://localhost:9000/api/podcast/podcast`).then((res)=>{
       if (!res.ok) {
         throw new Error("Ошибка загрузки подкаста")
         
